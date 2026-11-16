@@ -198,6 +198,10 @@ If you test this on another **OptiPlex 7090 Micro**, please report:
 
 Please **do not test MAX on an unsupported Dell model unless you understand the persistence warning above**.
 
+## Development notes
+
+Detailed hardware research, tested SMM calls, failed approaches and implementation decisions are preserved in [`docs/DEVELOPMENT-NOTES.md`](docs/DEVELOPMENT-NOTES.md).
+
 ## Project status
 
 **v1.0 — stable release for the tested Dell OptiPlex 7090 Micro.**
